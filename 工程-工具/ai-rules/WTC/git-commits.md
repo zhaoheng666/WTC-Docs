@@ -4,7 +4,7 @@
 
 本文件定义主项目**特有的** Git 提交规则。通用规则请参考：
 - **提交类型**: `docs/工程-工具/ai-rules/shared/git-commit-types.md`
-- **执行流程**: `.claude/skills/git-commit/SKILL.md`
+- **执行流程**: Agent Workbench 分发的 git-commit Skill（脚本、提交规则和类型表随 Skill 自带，本文的整理版保存在其 `references/commit-rules.md`，修改本文时同步更新）
 
 ---
 
@@ -32,7 +32,8 @@
 - `res_*/flavor/project.json`
 - `res_*/flavor/js_src/common/util/Config.js`
 - `res_*/resource_list/**/*.json`
-- `res_*/resource_dirs.json`
+
+`res_*/resource_dirs.json` **不是**构建产物：它是核心配置，必须纳入版本控制，不得按文件名整体排除；功能相关的改动纳入明确的任务范围，构建验证的临时环境修改按 hunk 恢复。
 
 ### 原则
 

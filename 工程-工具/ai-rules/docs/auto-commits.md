@@ -2,8 +2,7 @@
 
 **适用范围**: 仅 docs 子项目
 
-本文件不再维护一套独立于主项目的提交工作流。提交和推送统一使用主项目
-`.claude/skills/git-commit/SKILL.md`，提交类型使用
+本文件不再维护一套独立于主项目的提交工作流。提交和推送统一使用 Agent Workbench 分发的 git-commit Skill，提交类型使用
 [Git 提交类型规范](/工程-工具/ai-rules/shared/git-commit-types)。
 
 用户明确要求提交或推送时，该指令即授权执行当前已收口且范围明确的任务，

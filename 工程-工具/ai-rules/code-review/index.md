@@ -11,4 +11,4 @@
 ## 相关文件
 
 - **Skill 执行文件**: `.claude/skills/code-review/SKILL.md`
-- **Git 提交规范**: `.claude/skills/git-commit/SKILL.md`
+- **Git 提交规范**: Agent Workbench 分发的 git-commit Skill

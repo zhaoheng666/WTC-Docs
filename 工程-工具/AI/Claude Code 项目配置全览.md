@@ -22,7 +22,6 @@ WorldTourCasino/
     │       ├── apply.md              # /openspec:apply
     │       └── archive.md            # /openspec:archive
     └── skills/                        # 技能（自动/手动触发）
-        ├── git-commit/               # 项目自建 - Git 提交流程
         ├── code-review/              # 项目自建 - 代码审查
         ├── card-system-season-update/ # 项目自建 - 收集系统赛季更新
         ├── docs-to-google-drive/     # 项目自建 - 文档上传 Google Drive
@@ -143,17 +142,17 @@ commands/
 
 ### 4.1 项目自建技能（核心）
 
-#### git-commit — Git 提交流程
+#### git-commit — Git 提交流程（由 Agent Workbench 分发）
 
 ```
-路径: skills/git-commit/SKILL.md
+来源: Agent Workbench 的「WTC 提交与推送」能力，安装在用户级 Skills 目录，仓库内不再保留
 触发: "提交吧" / "commit" / "git push" / /git-commit
 ```
 
 | 特性 | 说明 |
 |------|------|
-| **自动调用 code-review** | 提交前强制执行代码审查 |
-| **确认流程** | 生成提交大纲 → 用户确认 → 执行提交 |
+| **两批次提交推送** | `prepare` 预检并同步远端，`deliver` 精确暂存、提交并推送 |
+| **收口边界** | 只提交已收口、范围明确的任务，不自动调用 code-review |
 | **提交顺序** | docs → extensions → 主项目 |
 | **提交格式** | `[类型] 产品代号：描述`（中文冒号） |
 | **禁止 AI 标识** | 不添加 "Co-Authored-By" 等 |
@@ -162,7 +161,7 @@ commands/
 
 ```
 路径: skills/code-review/SKILL.md
-触发: /code-review / "审查代码" / 由 git-commit 自动调用
+触发: /code-review / "审查代码"
 ```
 
 | 特性 | 说明 |
