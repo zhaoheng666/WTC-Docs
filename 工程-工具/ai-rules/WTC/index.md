@@ -13,6 +13,7 @@
 - [专业术语](/工程-工具/ai-rules/WTC/terminology) - 项目专有概念和术语
 - [Shell 脚本](/工程-工具/ai-rules/WTC/shell-scripts) - zsh 规范和最佳实践
 - [配置同步](/工程-工具/ai-rules/WTC/config-sync) - settings.json ↔ workspace 同步 📜 **强制**
+- [CCB 控件访问](/工程-工具/ai-rules/WTC/ccb-controller-binding) - 不遍历查找控件，用 jsController + 成员变量绑定 📜 **强制**
 
 ### Git 工作流
 
